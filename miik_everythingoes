@@ -1,0 +1,21 @@
+/*GENERAL*/
+.lo_t1{font-weight:bold; text-transform:uppercase;font-size:11px;} 
+lo_tw{border: 1px solid var(--f4); padding: 1px 5px 1px; border-radius: 3px; font-size:11px; font-weight: bold;} 
+subt_lo{font-size: 10px; font-family: anonymous pro; text-transform:uppercase;} 
+subt_lo2{font-size: 9.5px; text-transform:uppercase; font-weight:bold;} 
+subt_lo2::after{content:'·'; font-weight:bold;margin-left:4px;} 
+.quickinf, .quickinf2 {gap:10px;} .deco_lo{border-left:1px solid var(--adm3)!important;padding-left:10px;display:block;} 
+.border_lo{border:1px solid var(--f4)!important;padding:10px;} 
+.anecbg_lo{background: var(--f1);margin-left:-20px;margin-right:-20px;margin-bottom:-35px;}
+k1{font-family:anonymous pro; padding:3px 8px;font-size:9.5px;} 
+.infos2bis, .impinf, .infirl2{background-color:var(--f3);} .fixp7{background-color:var(--t4);} 
+/*INTERVIEW*/
+.ficheflex{display: flex; flex-direction: column; gap: 15px;} 
+.ficheflex img{width:40px; height:40px; margin-right:10px; opacity: .8;} 
+.fflex{display: flex; justify-content: flex-end; align-self: flex-end;} 
+.fquestion{max-width:80%; background: var(--t4); padding: 8px 10px; border-radius: 10px;border:1px solid var(--f1);} 
+.freponse{max-width:70%; background: var(--f2); padding: 8px 10px; border-radius: 10px; border: 1px solid var(--c1);} 
+/*ARBRE*/
+.lo_arbre {width: 500px; height: 130px; display: flex; flex-direction: row; justify-content: center;} 
+.lo_arbre span{width:30%; text-align:center; display:inline-block; background-color:var(--f2); padding: 4px 7px; margin: 8px; border-radius: 8px; border: 1px solid var(--c1);} 
+.geneabarre{width:150px; border-bottom: 1px solid var(--f1);}
